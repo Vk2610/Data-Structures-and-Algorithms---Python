@@ -1,5 +1,13 @@
-marks = [98, 65, 78, 97, 95, 45]
-first = marks[0]
-print("First element:", first)
+def find_paper(papers, name):
+  for paper in papers:
+    if paper == name:
+      return True
+  return False
 
-# No matter how large the list is, accessing the first element is always O(1) time complexity.
+paper = ["Paper1", "Paper2", "Paper3", "Paper4", "Paper5"]
+name_to_find = "Paper3"
+
+if find_paper(paper, name_to_find):
+  print(f"{name_to_find} found in the list.")
+else:
+  print(f"{name_to_find} not found in the list.")
